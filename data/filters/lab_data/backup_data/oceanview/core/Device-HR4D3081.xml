@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<deviceFile name="HR4000" id="1">
+    <VisualName>Device:HR4D3081</VisualName>
+    <Consumers>
+        <child>HR4D3081_1</child>
+        <id>101</id>
+    </Consumers>
+    <shortDescription>Device</shortDescription>
+    <pointX>25</pointX>
+    <pointY>225</pointY>
+    <Identification>HR4D3081</Identification>
+</deviceFile>
